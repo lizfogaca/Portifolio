@@ -1,0 +1,25 @@
+.secao-projeto{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.lista-de-projetos a{
+    text-decoration: none;
+    color: burlywood;
+    font-size: 18px;
+    margin: 10px;
+    border: 1px solid rgb(49, 48, 48);
+    padding: 8px;
+    border-radius: 8px;
+}
+.lista-de-projetos img{
+    width: 60%;
+    border-radius: 10px;
+}
+.lista-de-projetos li{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    align-items: center;
+}
